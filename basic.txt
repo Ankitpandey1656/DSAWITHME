@@ -1,0 +1,3 @@
+recursion:- recursion is problem soloving technique. it solve the problem by calling itself repeatedly.
+1. it depneds on the solution of smaller instance of same problem
+2. if recursion has no base condition then it called itself infintly and in last it give stack overflow 
